@@ -18,7 +18,7 @@ The mod adds several new gem types, each with its own ore, tools, armor and craf
 
 ## Building from source
 ```sh
-gradlew build
+gradlew build || ./gradlew build
 ```
 
 The compiled `.jar` ends up in `build/libs/`.
